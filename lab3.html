@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Візитівка студента</title>
+</head>
+<body>
+  <main>
+    <h1>Візитівка студента — Шелухін Микита</h1>
+
+    <h2>Про мене та навчання</h2>
+    <p>Студент групи ІСТ-11 у Державному університеті інформаційно-комунікаційних технологій (<a href="https://duikt.edu.ua" target="_blank">ДУІКТ</a>).</p>
+
+    <h3>Корисні ресурси</h3>
+    <ul>
+      <li>Кафедра ІПЗАС</li>
+      <li>Навчальні матеріали та лабораторні роботи</li>
+      <li>Розклад та дистанційне навчання</li>
+    </ul>
+
+    <h2>Галерея та посилання</h2>
+    <p>Перехід на сторінку кафедри через зображення:</p>
+    <a href="https://duikt.edu.ua/ua/180-zagalna-informaciya-kafedra-inzhenerii-programnogo-zabezpechennya-avtomatizovanih-sistem" target="_blank">
+      <img src="https://duikt.edu.ua/img/kaf/ipzas.png" alt="Логотип кафедри ІПЗАС" width="200" height="200">
+    </a>
+
+    <h3>Фото з університету</h3>
+    <img src="https://duikt.edu.ua/uploads/g_202_16891744.jpeg" alt="ДУІКТ 4 вересня" width="320" height="200">
+
+    <h2>Етапи виконання лабораторної роботи</h2>
+    <ol>
+      <li>Створення базової структури HTML-документа</li>
+      <li>Додавання заголовків, списків і зображень</li>
+      <li>Створення форми зворотного зв'язку та перевірка у браузері</li>
+    </ol>
+
+    <h2>Форма зворотного зв'язку</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Вибір формату спілкування та інтересів</legend>
+
+        <p>Оберіть зручний формат зв'язку:</p>
+        <input id="contact-email" type="radio" name="contact_format" value="email" checked>
+        <label for="contact-email">Електронна пошта</label>
+
+        <input id="contact-chat" type="radio" name="contact_format" value="chat">
+        <label for="contact-chat">Месенджер</label>
+
+        <p>Оберіть напрями, які цікавлять:</p>
+        <input id="topic-html" type="checkbox" name="topics" value="html">
+        <label for="topic-html">Верстка HTML</label>
+
+        <input id="topic-git" type="checkbox" name="topics" value="git">
+        <label for="topic-git">Робота з Git та GitHub</label>
+
+        <input id="topic-web" type="checkbox" name="topics" value="web">
+        <label for="topic-web">Вебтехнології</label>
+      </fieldset>
+
+      <p>
+        <label for="student-message">Пояснення / повідомлення (введіть текст запиту або коментар до візитівки):</label><br>
+        <textarea id="student-message" name="message" rows="4" cols="50" placeholder="Напишіть тут ваше повідомлення або коментар..."></textarea>
+      </p>
+
+      <button type="submit">Надіслати</button>
+    </form>
+  </main>
+</body>
+</html>
