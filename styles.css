@@ -1,0 +1,140 @@
+/* Загальні стилі сторінки: колір тексту, фон та шрифт */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  color: #1e293b;
+  background-color: #eef2f6;
+  margin: 0;
+  padding: 24px;
+}
+
+/* Основний контейнер за ідентифікатором */
+#page-container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+/* Шапка візитівки */
+.profile-header {
+  background-color: #0f294a;
+  color: #f8fafc;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border-left: 6px solid #38bdf8;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #bae6fd;
+  margin: 8px 0 0 0;
+}
+
+/* Заголовки та абзаци */
+h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+h2 {
+  font-size: 21px;
+  color: #0f294a;
+  margin-top: 0;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+h3 {
+  font-size: 17px;
+  color: #1d4ed8;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+ul, ol {
+  font-size: 15px;
+  padding-left: 24px;
+  margin-top: 4px;
+  margin-bottom: 14px;
+}
+
+/* Блоки-картки за класом */
+.card {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-bottom: 18px;
+}
+
+/* Зображення та підпис */
+#kaf-logo {
+  border: 2px solid #0284c7;
+  border-radius: 8px;
+  padding: 6px;
+  background-color: #ffffff;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+.photo-box {
+  margin: 10px 0 0 0;
+  padding: 10px;
+  border: 1px dashed #64748b;
+  border-radius: 6px;
+  background-color: #ffffff;
+  display: inline-block;
+}
+
+.campus-photo {
+  border-radius: 4px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* Форма та кнопка */
+.form-group {
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background-color: #ffffff;
+}
+
+#comment-area {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 10px;
+  border: 1px solid #64748b;
+  border-radius: 6px;
+}
+
+#submit-btn {
+  font-size: 15px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #0284c7;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 22px;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+/* Окремий акцент для секції відповідей */
+#qa-section {
+  background-color: #f0f9ff;
+  border-color: #7dd3fc;
+}

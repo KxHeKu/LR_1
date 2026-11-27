@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Візитівка студента — Основи CSS</title>
+  <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <main id="page-container">
+    <header class="profile-header">
+      <h1>Шелухін Микита — Група ІСТ-11</h1>
+      <p class="subtitle">Студент Державного університету інформаційно-комунікаційних технологій (ДУІКТ)</p>
+    </header>
+
+    <section class="card">
+      <h2>Про мене</h2>
+      <p>
+        Вітаю на моїй сторінці! Я вивчаю основи вебтехнологій, розмітку HTML та стилізацію сторінок за допомогою CSS.
+        Детальніше про університет можна дізнатися на
+        <a href="https://duikt.edu.ua" target="_blank">офіційному сайті ДУІКТ</a>.
+      </p>
+
+      <h3>Мої цілі у веб розробці</h3>
+      <ul>
+        <li>Впевнено верстати адаптивні сторінки на HTML5 та CSS3</li>
+        <li>Грамотно працювати з системами контролю версій Git та GitHub</li>
+        <li>Розвивати навички створення зручних інтерфейсів</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Галерея</h2>
+      <p>Натисніть на логотип кафедри, щоб перейти на її сторінку:</p>
+      <a href="https://duikt.edu.ua/ua/180-zagalna-informaciya-kafedra-inzhenerii-programnogo-zabezpechennya-avtomatizovanih-sistem" target="_blank">
+        <img id="kaf-logo" src="https://duikt.edu.ua/img/kaf/ipzas.png" alt="Логотип кафедри ІПЗАС" width="180" height="180">
+      </a>
+
+      <h3>Фото з університету</h3>
+      <figure class="photo-box">
+        <img class="campus-photo" src="https://duikt.edu.ua/uploads/g_202_16891744.jpeg" alt="ДУІКТ 4 вересня" width="360" height="220">
+        <figcaption>ДУІКТ — навчальний корпус та студентське життя</figcaption>
+      </figure>
+    </section>
+
+    <section class="card">
+      <h2>Форма зворотного зв'язку</h2>
+      <form id="feedback-form" action="#" method="post">
+        <fieldset class="form-group">
+          <legend>Параметри звернення</legend>
+
+          <p>Оберіть спосіб зв'язку:</p>
+          <input id="via-email" type="radio" name="channel" value="email" checked>
+          <label for="via-email">Email</label>
+
+          <input id="via-tg" type="radio" name="channel" value="telegram">
+          <label for="via-tg">Месенджер</label>
+
+          <p>Оберіть теми, які цікавлять:</p>
+          <input id="chk-html" type="checkbox" name="topics" value="html">
+          <label for="chk-html">HTML</label>
+
+          <input id="chk-css" type="checkbox" name="topics" value="css">
+          <label for="chk-css">CSS</label>
+
+          <input id="chk-git" type="checkbox" name="topics" value="git">
+          <label for="chk-git">Git</label>
+        </fieldset>
+
+        <p>
+          <label for="comment-area">Коментар або запитання (вкажіть тему звернення та деталі):</label><br>
+          <textarea id="comment-area" name="comment" rows="4" cols="45" placeholder="Введіть текст повідомлення..."></textarea>
+        </p>
+
+        <button id="submit-btn" type="submit">Надіслати</button>
+      </form>
+    </section>
+
+    <section id="qa-section" class="card">
+      <h2>Контрольні запитання та відповіді</h2>
+
+      <h3>1. Що таке CSS і для чого він використовується?</h3>
+      <p>CSS (Cascading Style Sheets) — це мова каскадних таблиць стилів, яка відповідає за зовнішній вигляд HTML-документа: кольори, шрифти, розміри, відступи та розташування елементів.</p>
+
+      <h3>2. Які є способи підключення CSS до HTML-сторінки?</h3>
+      <ol>
+        <li>Зовнішній CSS — окремий <code>.css</code> файл, підключений через <code>&lt;link rel="stylesheet" href="styles.css"&gt;</code>.</li>
+        <li>Вкладений (внутрішній) CSS — правила всередині тегу <code>&lt;style&gt;</code> у секції <code>&lt;head&gt;</code>.</li>
+        <li>Вбудований (inline) CSS — атрибут <code>style="..."</code> безпосередньо в тегу елемента.</li>
+      </ol>
+
+      <h3>3. У чому різниця між селектором елемента, класу та ідентифікатора?</h3>
+      <p>Селектор елемента (наприклад, <code>p</code>) діє на всі такі теги, селектор класу (<code>.card</code>) — на групу елементів із цим класом, а ідентифікатор (<code>#page-container</code>) позначає конкретний унікальний елемент на сторінці.</p>
+
+      <h3>4. Як працюють властивості відступів і рамок (margin, padding, border)?</h3>
+      <p><code>padding</code> — внутрішній відступ між вмістом і рамкою, <code>border</code> — сама рамка навколо елемента, а <code>margin</code> — зовнішній відступ від рамки до сусідніх елементів або краю сторінки.</p>
+    </section>
+  </main>
+</body>
+</html>
