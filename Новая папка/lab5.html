@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота — Каскадування, спадкування та властивості CSS</title>
+
+  <!-- Підключення зовнішнього файлу стилів (external CSS) -->
+  <link rel="stylesheet" type="text/css" href="styles.css">
+
+  <!-- Внутрішній стиль (internal CSS) для демонстрації пріоритетів та !important -->
+  <style>
+    /* Завдання 1: Пріоритетність стилів — internal стиль для h1 */
+    h1 {
+      color: blue;
+      background-color: #e0f2fe;
+    }
+
+    /* Завдання 2: Каскадування та його механізм — використання !important у внутрішньому стилі для h2 */
+    h2.cascade-demo {
+      color: #b91c1c !important;
+      background-color: #fee2e2 !important;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Завдання 1: Пріоритетність стилів (inline, internal, external) -->
+    <!-- Відображається inline-стиль, оскільки він має вищий пріоритет за internal та external стилі -->
+    <h1 style="color: #0f766e; background-color: #ccfbf1;">
+      Відображається стиль inline, бо має найвищий пріоритет
+    </h1>
+
+    <!-- Завдання 2: Каскадування та його механізм з !important для h2 -->
+    <h2 class="cascade-demo">
+      Властивість !important у внутрішньому стилі перебиває звичайні правила із зовнішнього та внутрішнього каскаду, навіть якщо інший селектор має вищу специфічність без !important.
+    </h2>
+
+    <!-- Завдання 3: Спадкування стилів від батьківських елементів (клас parent у div та клас child у p) -->
+    <div class="parent">
+      Використано стиль батьківського елемента (.parent): font-family: Georgia, serif, розмір шрифту 18px, темно-синій колір тексту та світлий фон.
+      <p class="child">
+        Дочірній елемент (.child) успадкував шрифт від батька, але відрізняється розміром шрифту (15px), курсивом, іншим кольором тексту (#7c2d12) та власною рамкою.
+      </p>
+    </div>
+
+    <!-- Завдання 4: Визначення кольорів у CSS (іменований, шістнадцятковий, RGB, RGBA) -->
+    <div class="color-named">Іменований Колір</div>
+    <div class="color-hex">Шістнадцятковий Колір</div>
+    <div class="color-rgb">RGB Колір</div>
+    <div class="color-rgba">RGBA Колір</div>
+
+    <!-- Завдання 5: Робота з фоновими зображеннями та фоновим кольором -->
+    <div class="bg-image-box">
+      Фонове зображення та налаштування background-size / background-position / background-repeat для елемента div.
+    </div>
+    <div class="bg-color-box">
+      Окремий фоновий колір для наступного елемента div.
+    </div>
+
+    <!-- Завдання 6: Зміна стилю тексту (жирний, курсив, підкреслення + спеціальні властивості, 4 рядки) -->
+    <p class="text-bold">Рядок 1: Жирний текст (font-weight: bold).</p>
+    <p class="text-italic">Рядок 2: Курсивний текст (font-style: italic).</p>
+    <p class="text-underline">Рядок 3: Підкреслений текст (text-decoration: underline).</p>
+    <p class="text-special">Рядок 4: Спеціальні властивості — text-transform: uppercase та letter-spacing: 2px.</p>
+
+    <!-- Завдання 7: Розмір шрифту (%, em, rem — 3 елементи p) та відступи margin і padding (2 елементи div) -->
+    <p class="font-percent">Абзац 1: розмір шрифту задано у відсотках (115%).</p>
+    <p class="font-em">Абзац 2: розмір шрифту задано в одиницях em (1.25em).</p>
+    <p class="font-rem">Абзац 3: розмір шрифту задано в одиницях rem (1.2rem).</p>
+
+    <div class="spacing-box-one">Блок div 1: зовнішні відступи (margin) та внутрішні відступи (padding).</div>
+    <div class="spacing-box-two">Блок div 2: інші значення margin та padding для порівняння.</div>
+
+    <!-- Завдання 8: Вирівнювання тексту (text-align) та тінь тексту (text-shadow) — два елементи p -->
+    <p class="align-shadow-one">Перший абзац: вирівнювання по центру (text-align: center) та тінь тексту (text-shadow).</p>
+    <p class="align-shadow-two">Другий абзац: вирівнювання праворуч (text-align: right) та подвійна тінь тексту (text-shadow).</p>
+
+    <!-- Завдання 9: Властивості рамок (товщина, стиль та колір для div) -->
+    <div class="border-demo">
+      Блок div із заданими властивостями рамки: товщина, стиль та колір.
+    </div>
+
+    <!-- Завдання 10: Зміна розмірів блоків (width, height, margin, padding та background-color для div) -->
+    <div class="box-size-demo">
+      Блок div зі зміненими розмірами (width, height), відступами (margin, padding) та фоновим кольором.
+    </div>
+
+    <!-- Відповіді на контрольні питання до лабораторної роботи у нумерованому списку -->
+    <section>
+      <h2>Відповіді на контрольні запитання</h2>
+      <ol>
+        <li>
+          <strong>Що таке каскадування у CSS і за якими критеріями визначається пріоритет стилів?</strong>
+          Каскадування — це механізм визначення того, яке саме CSS-правило застосується до елемента за наявності конфліктів. Пріоритет залежить від важливості (<code>!important</code>), специфічності селектора (inline-стилі &gt; <code>#id</code> &gt; <code>.class</code> &gt; теги) та порядку джерела (пізніше правило перекриває попереднє за однакової специфічності).
+        </li>
+        <li>
+          <strong>У чому полягає спадкування у CSS і які властивості успадковуються автоматично?</strong>
+          Спадкування дозволяє дочірнім елементам переймати значення деяких властивостей батьківських елементів. Зазвичай успадковуються текстові та шрифтові властивості (<code>color</code>, <code>font-family</code>, <code>font-size</code>, <code>line-height</code>), тоді як геометрія та рамки (<code>margin</code>, <code>padding</code>, <code>border</code>, <code>background</code>) за замовчуванням не успадковуються.
+        </li>
+        <li>
+          <strong>Які способи задання кольорів існують у CSS та чим відрізняється RGBA від RGB?</strong>
+          Кольори можна задавати ключовими словами (наприклад, <code>teal</code>), у шістнадцятковому форматі (<code>#rrggbb</code>), функцією <code>rgb(r, g, b)</code> або <code>rgba(r, g, b, a)</code>. Формат <code>rgba</code> додає четвертий параметр — альфа-канал прозорості від <code>0</code> (повністю прозорий) до <code>1</code> (непрозорий).
+        </li>
+        <li>
+          <strong>У чому різниця між одиницями виміру шрифту px, %, em та rem?</strong>
+          <code>px</code> — фіксована одиниця; <code>%</code> та <code>em</code> розраховуються відносно розміру шрифту поточного/батьківського елемента (при вкладенні <code>em</code> може накопичуватися); <code>rem</code> завжди відраховується від розміру шрифту кореневого елемента <code>&lt;html&gt;</code>.
+        </li>
+        <li>
+          <strong>Що входить до блокової моделі CSS (Box Model) і за що відповідають margin, border та padding?</strong>
+          Блокова модель описує елемент як прямокутну область, що складається з контенту (<code>width</code>/<code>height</code>), внутрішнього відступу між контентом і рамкою (<code>padding</code>), рамки (<code>border</code>) та зовнішнього відступу до сусідніх елементів (<code>margin</code>).
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

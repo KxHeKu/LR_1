@@ -1,0 +1,173 @@
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  margin: 0;
+  padding: 20px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Завдання 1: Пріоритетність стилів — external стиль для h1 (нижчий пріоритет за inline та internal) */
+h1 {
+  color: green;
+  background-color: #dcfce7;
+  padding: 12px;
+}
+
+/* Завдання 2: Каскадування та його механізм — базова стилізація h2 у зовнішньому файлі */
+h2 {
+  color: #1e3a8a;
+  margin-top: 24px;
+}
+
+/* Завдання 3: Спадкування стилів від батьківських елементів */
+.parent {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  color: #1e3a8a;
+  background-color: #eff6ff;
+  padding: 14px;
+  margin: 12px 0;
+  border-left: 4px solid #2563eb;
+}
+
+.child {
+  font-size: 15px;
+  font-style: italic;
+  color: #7c2d12;
+  background-color: #fff7ed;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #fdba74;
+}
+
+/* Завдання 4: Визначення кольорів у CSS (іменований, HEX, RGB, RGBA) */
+.color-named {
+  color: white;
+  background-color: darkslateblue;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.color-hex {
+  color: #111827;
+  background-color: #fde68a;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.color-rgb {
+  color: rgb(255, 255, 255);
+  background-color: rgb(30, 64, 175);
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.color-rgba {
+  color: rgba(15, 23, 42, 0.95);
+  background-color: rgba(16, 185, 129, 0.35);
+  padding: 10px;
+  margin: 8px 0;
+}
+
+/* Завдання 5: Робота з фоновими зображеннями та фоновим кольором */
+.bg-image-box {
+  background-image: url("https://duikt.edu.ua/uploads/g_202_16891744.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.85);
+  padding: 24px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.bg-color-box {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+/* Завдання 6: Зміна стилю тексту (4 рядки) */
+.text-bold {
+  font-weight: bold;
+}
+
+.text-italic {
+  font-style: italic;
+}
+
+.text-underline {
+  text-decoration: underline;
+}
+
+.text-special {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Завдання 7: Розмір шрифту (%, em, rem — 3 елементи p) та відступи (2 елементи div) */
+.font-percent {
+  font-size: 115%;
+}
+
+.font-em {
+  font-size: 1.25em;
+}
+
+.font-rem {
+  font-size: 1.2rem;
+}
+
+.spacing-box-one {
+  margin: 16px 0;
+  padding: 14px 18px;
+  background-color: #f1f5f9;
+}
+
+.spacing-box-two {
+  margin: 20px 10px;
+  padding: 18px;
+  background-color: #e0e7ff;
+}
+
+/* Завдання 8: Вирівнювання тексту та тінь тексту (два елементи p) */
+.align-shadow-one {
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(15, 23, 42, 0.35);
+}
+
+.align-shadow-two {
+  text-align: right;
+  text-shadow: -1px -1px 1px #ffffff, 2px 2px 4px rgba(30, 58, 138, 0.45);
+}
+
+/* Завдання 9: Властивості рамок для елемента div */
+.border-demo {
+  border-width: 3px;
+  border-style: dashed;
+  border-color: #0284c7;
+  padding: 14px;
+  margin: 12px 0;
+}
+
+/* Завдання 10: Зміна розмірів блоків (width, height, margin, padding, background-color) */
+.box-size-demo {
+  width: 360px;
+  height: 110px;
+  margin: 16px 0;
+  padding: 16px;
+  background-color: #fef3c7;
+  border: 1px solid #f59e0b;
+}
